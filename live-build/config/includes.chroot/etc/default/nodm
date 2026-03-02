@@ -1,0 +1,1 @@
+NODM_ENABLED=true\nNODM_USER=kali\nNODM_XINIT=/usr/local/bin/start-interface.sh\nNODM_XSESSION=/usr/local/bin/start-interface.sh\nNODM_X_OPTIONS="-nolisten tcp"\nNODM_MIN_SESSION_TIME=60

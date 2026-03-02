@@ -1,0 +1,13 @@
+xserver-xorg-core
+xserver-xorg-video-all
+xserver-xorg-input-all
+xinit
+nodm
+matchbox-window-manager
+libwebkit2gtk-4.1-0
+libayatana-appindicator3-1
+librsvg2-common
+firefox-esr
+plymouth
+plymouth-themes
+x11-xserver-utils

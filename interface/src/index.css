@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", monospace;
+  --color-neon-green: #00ff41;
+  --color-dark-green: #003b11;
+}
+
+@layer base {
+  body {
+    background-color: black;
+    color: var(--color-neon-green);
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom glow effects */
+.glow-border {
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+}
+
+.glow-text {
+  text-shadow: 0 0 5px rgba(0, 255, 65, 0.5);
+}

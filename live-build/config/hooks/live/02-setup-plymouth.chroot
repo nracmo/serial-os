@@ -1,0 +1,4 @@
+#!/bin/bash
+# Set high-contrast boot theme
+plymouth-set-default-theme glow
+update-initramfs -u
